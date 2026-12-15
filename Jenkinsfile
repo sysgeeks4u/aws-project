@@ -1,4 +1,4 @@
-//This is CI / CD & CD Process
+//This is to implement CI CD & CD process
 pipeline {
   agent any
    stages 
@@ -7,7 +7,7 @@ pipeline {
      {
        steps
        {
-         //Git source code url address
+         //Download Git source code url address
          git branch: 'main', url: 'https://github.com/sysgeeks4u/Maven-Tomcat.git'
        }
      }
